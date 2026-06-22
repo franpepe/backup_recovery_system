@@ -1,0 +1,13 @@
+# Don't track backup archive files (could be too large)
+backups/*.tar.gz
+
+# Don't track generated log files (personal/sensitive)
+logs/*.log
+
+# Track the .gitkeep placeholder files
+!logs/.gitkeep
+
+# OS junk files
+.DS_Store
+Thumbs.dby
+
